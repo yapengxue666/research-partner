@@ -1,0 +1,4 @@
+interface:
+  display_name: "研究合伙人"
+  short_description: "主动澄清调研目标，遇到关键取舍请你决策，追溯证据并检验结论"
+  default_prompt: "请用 $research-partner 调研我关心的问题，先澄清会改变方向的信息，遇到关键取舍时给出选项和建议。"
